@@ -1,22 +1,34 @@
-# Bálint Roland
+# Roland Bálint
 
-## Software Engineer
+<div style="display:flex; align-items:flex-start; gap:16px;">
+  <img src="me.jpeg" alt="me" height="200" />
+  <div>
+    <h2>Software Engineer</h2>
+    <p>
+      <b>Cluj-Napoca, Romania</b><br>
+      Email: <a href="mailto:broland29@proton.me">broland29@proton.me</a><br>
+      Website: <a href="https://broland29.github.io/">broland29.github.io</a><br>
+      LinkedIn: <a href="https://www.linkedin.com/in/broland29/">https://www.linkedin.com/in/broland29/</a><br>
+      GitHub: <a href="https://github.com/broland29">https://github.com/broland29</a>
+    </p>
+  </div>
+</div>
 
-Cluj-Napoca, Romania  | Email: broland29@proton.me | Website: https://broland29.github.io/  
-LinkedIn: https://www.linkedin.com/in/broland29/ | GitHub: https://github.com/broland29  
 
 ---
 
 ## Summary
-Software engineer with experience in QA automation and software development, mainly using Python and C++. Worked on embedded systems, testing frameworks, and CI/CD automation with GitHub Actions. Background in cybersecurity studies, with hands-on projects in computer vision, automation, and IoT.
+Software engineer with a passion for secure, high-quality code. Experienced in both software development and quality assurance within the medical and automotive industries. Strong background in software design, with a deep curiosity for learning, discovering, and reverse-engineering new systems. Advocate for privacy and promoter of cybersecurity best practices.
 
 ---
 
 ## Skills
-- **Languages:** Python, C++, Java, SQL
-- **Testing & QA:** Selenium, Pytest, Google Test, Manual Testing  
-- **Tools & Platforms:** Git, GitHub Actions, AWS, Embedded Systems, Vector Tools  
-- **Other:** OpenCV, Arduino, Cybersecurity Fundamentals  
+- **Programming Languages:** Python, Java, C++, SQL  
+- **Testing & QA:** Selenium, Pytest, Manual Testing  
+- **DevOps & CI/CD:** GitHub Actions, AWS (ECS, S3), Docker  
+- **Tools & Platforms:** Linux, Git, GitHub, Embedded Systems  
+- **Cybersecurity:** Secure Coding, Privacy Principles, Threat Awareness  
+- **Soft Skills:** Conflict Resolution, Complex Problem Solving, Communication
 
 ---
 
@@ -24,46 +36,38 @@ Software engineer with experience in QA automation and software development, mai
 
 **QA Engineer** — Perficient Romania  
 _March 2025 – Present_  
-- Tested a web solution developed for pathologists, to analyze cancerous tissue slides for cancer treatment.
-- Reverse engineered and documented a **Python/Selenium automation framework**.
-- **Migrated the framework to AWS**:
-    - wrote GitHub Workflows to deploy, configure and run the framework as a Linux Docker image in ECR
-    - maintanied and analyzed automatic nightly runs and reports generated in S3
-    - significantly improved code quality and cross-compatibility
-- Implemented **communication with test case software through their REST API**:
+- Tested a web solution developed for pathologists.
+- Reverse engineered and documented a **Python/Selenium** automation framework.
+- Migrated the framework to **AWS**:
+    - wrote **GitHub Workflows** to deploy, configure, and run the suite as a Linux Docker image on AWS ECR
+    - maintanied and analyzed automatic nightly runs and reports generated in **S3**
+    - significantly improved **code quality** and **cross-compatibility**
+- Implemented communication with test case software through their **REST API**:
     - the suite could execute tests just like a human would, with results saved as JSON files
-    - the results then were uploaded to Jama, the software we used to store our test cases and test runs
-- Wrote bug reports, kept in touch with developers, validated functionalities.
+    - the results then were uploaded to Jama Connect, the software we used to store our test cases and test runs
+- Wrote **bug reports**, kept in touch with developers, validated functionalities.
 
 **Software Engineer** — Bosch Romania  
 _July 2023 – July 2024_  
-- Worked on an **embedded high-level automotive software** written in **C++/C**.  
-- Got familiar with Git, agile environments, automotive technologies.
-- Verified reliability with **Google Test** and vector tools.  
+- Interacted with an **embedded** high-level automotive software written in **C++/C**.  
+- Got familiar with **Git**, **agile** environments, automotive technologies.
+- Analyzed signals from measurements to find out possible errors.
 
 ---
 
 ## Projects
-**OpenCB: A vision system for chessboard state detection and chess move validation**     
-_Bachelor Thesis, 2024_  
-- Two webcams and a desktop application used to detect chessboard state and validity of chess moves.
-    - image processing algorithms for extracting cell images (containing chess pieces)
-    - three options for classification: KNN, SVM or CNN
-    - chess move validator algorithm written from scratch
-- Technologies used: C++, C++ Qt (for GUI), Python (Tensorflow), laTeX (for documentation).
-- GitHub: https://github.com/broland29/open-cb.
-- Documentation: https://drive.proton.me/urls/QP9KSXXBVG#zpLdZbLM6yPU.
+**OpenCB**     
+Desktop app, tied to two webcams, to recognize chess pieces, and validate chess moves. 
+- Several **image processing algorithms** used for extracting images of pieces (ex: Gaussian Filtering, Canny Edge Detection, Hough Line Detection)
+- **Classification** of the extracted piece images, with three possible algorithms: K-Nearest Neighbors, Support Vector Machine, Convolutional Neural Network.
+- Chess move validator algorithm written from scratch, with appropriate unit tests.
+- Technologies: **C++**, C++ Qt, **Python**, Tensorflow.
+- GitHub repo with source code and documentation: https://github.com/broland29/open-cb.
 
 **Bunny Hop**  
-_University Project, 2023_  
-- A Python desktop application, a game where the bunny has to reach the carrot.
-- Demonstration of an cient-server, OOP project, filled with design patterns.
+A game where the bunny has to reach the carrot.
+- Demonstration of a client-server OOP project showcasing multiple design patterns.
 - mathematical algorithms, database, charts for statistics, internationalization.
-
-**RC Car:**  
-_University Project, 2021_  
-- Remote-controlled car built with Arduino and accessories
-- Fun little group project 
 
 ---
 
@@ -83,6 +87,8 @@ _University of Limerick, Ireland, 2022 Autumn_
 ---
 
 ## Languages
-**English**: Certificate in Advanced English (Cambridge) - Level C2  
-**Hungarian**: native language  
-**Romanian**: second language  
+**English**: C2 Proficiency (Cambridge).  
+
+**Hungarian**: native language.
+
+**Romanian**: second language.  
