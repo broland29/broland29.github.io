@@ -2,17 +2,154 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Bálint Roland - CV</title>
-  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <title>Roland Bálint - CV</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<div id="cv-container"></div>
-<button onclick="window.print()">Download as PDF</button>
+  <button onclick="window.print()">Download as PDF</button>
 
-<script src="script.js"></script>
+  <header>
+    <img src="me.jpeg"/>
+    <div>
+      <h1>Roland Bálint</h1>
+      <h2>Software Engineer</h2>
+      <p>
+        <strong>Cluj-Napoca, Romania</strong><br>
+        Email: <a href="mailto:balintroli2001@gmail.com">balintroli2001@gmail.com</a><br>
+        LinkedIn: <a href="https://www.linkedin.com/in/broland29/">linkedin.com/in/broland29</a><br>
+        GitHub: <a href="https://github.com/broland29">github.com/broland29</a>
+      </p>
+    </div>
+  </header>
+
+  <hr>
+
+  <section>
+    <h2>Summary</h2>
+    <p>
+      Software engineer with a passion for secure, high-quality code. Experienced in both software development and quality assurance within the medical and automotive industries. Strong background in software design, with a deep curiosity for learning, discovering, and reverse-engineering new systems. Advocate for privacy and promoter of cybersecurity best practices.
+    </p>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>Skills</h2>
+    <ul>
+      <li><strong>Programming Languages:</strong> Python, Java, C++, SQL</li>
+      <li><strong>Testing & QA:</strong> Selenium, Pytest, Manual Testing</li>
+      <li><strong>DevOps & CI/CD:</strong> GitHub Actions, AWS (ECS, S3), Docker</li>
+      <li><strong>Tools & Platforms:</strong> Linux, Git, GitHub, Embedded Systems</li>
+      <li><strong>Cybersecurity:</strong> Secure Coding, Privacy Principles, Threat Awareness</li>
+      <li><strong>Soft Skills:</strong> Conflict Resolution, Complex Problem Solving, Communication</li>
+    </ul>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>Experience</h2>
+
+    <article>
+      <h3>QA Engineer — Perficient Romania</h3>
+      <p><em>March 2025 – Present</em></p>
+      <ul>
+        <li>Tested a web solution developed for pathologists.</li>
+        <li>Reverse engineered and documented a <strong>Python/Selenium</strong> automation framework.</li>
+        <li>Migrated the framework to <strong>AWS</strong>:
+          <ul>
+            <li>Wrote <strong>GitHub Workflows</strong> to deploy, configure, and run the suite as a Linux Docker image on AWS ECR.</li>
+            <li>Maintained and analyzed automatic nightly runs and reports generated in <strong>S3</strong>.</li>
+            <li>Significantly improved <strong>code quality</strong> and <strong>cross-compatibility</strong>.</li>
+          </ul>
+        </li>
+        <li>Implemented communication with test case software through their <strong>REST API</strong>:
+          <ul>
+            <li>The suite could execute tests just like a human would, with results saved as JSON files.</li>
+            <li>Results were uploaded to Jama Connect, where test cases and runs were managed.</li>
+          </ul>
+        </li>
+        <li>Wrote <strong>bug reports</strong>, kept in touch with developers, validated functionalities.</li>
+      </ul>
+    </article>
+
+    <article>
+      <h3>Software Engineer — Bosch Romania</h3>
+      <p><em>July 2023 – July 2024</em></p>
+      <ul>
+        <li>Interacted with an <strong>embedded</strong> high-level automotive software written in <strong>C++/C</strong>.</li>
+        <li>Gained experience with <strong>Git</strong>, <strong>agile</strong> methodologies, and automotive technologies.</li>
+        <li>Analyzed signals from measurements to detect and interpret possible errors.</li>
+      </ul>
+    </article>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>Projects</h2>
+
+    <article>
+      <h3>OpenCB</h3>
+      <p>Desktop app connected to two webcams to recognize chess pieces and validate chess moves.</p>
+      <ul>
+        <li>Implemented several <strong>image processing algorithms</strong> (Gaussian Filtering, Canny Edge Detection, Hough Line Detection).</li>
+        <li><strong>Classification</strong> of extracted piece images using KNN, SVM, and CNN algorithms.</li>
+        <li>Chess move validator algorithm written from scratch, with thorough unit testing.</li>
+        <li>Technologies: <strong>C++</strong>, C++ Qt, <strong>Python</strong>, TensorFlow.</li>
+        <li>GitHub: <a href="https://github.com/broland29/open-cb">github.com/broland29/open-cb</a></li>
+      </ul>
+    </article>
+
+    <article>
+      <h3>Bunny Hop</h3>
+      <p>A game where the bunny must reach the carrot.</p>
+      <ul>
+        <li>Demonstrates client-server <strong>OOP design with design patterns</strong> such as Singleton, Observer, State.</li>
+        <li>Implements A* algorithm to display ideal path at the end of the game.</li>
+        <li>Uses a <strong>MySQL database</strong> to keep track of games.</li>
+        <li>Statistics are shown with the help of the matplotlib library.</li>
+        <li>Supports three languages (English, Romanian, Hungarian), stored in JSON format.</li>
+      </ul>
+    </article>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>Education</h2>
+    <ul>
+      <li>
+        <strong>MSc — Cybersecurity Engineering (English)</strong><br>
+        <em>Technical University of Cluj-Napoca; 2024 - Present</em><br>
+        <small>Skills: Reverse Engineering, Malware Analysis, Information Security, Data Privacy, Vulnerability Scanning</small>
+      </li>
+      <li>
+        <strong>BSc — Computer Engineering (English)</strong><br>
+        <em>Technical University of Cluj-Napoca; 2020 - 2024</em><br>
+        <small>Skills: Software Development, Programming, Hardware Programming, Documentation, Data Structures, Algorithms</small>
+      </li>
+      <li>
+        <strong>BSc — Erasmus Semester Abroad — Computer Science</strong><br>
+        <em>University of Limerick, Ireland; Autumn 2022</em><br>
+        <small>Skills: Computer Science, English</small>
+      </li>
+    </ul>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>Languages</h2>
+    <ul>
+      <li><strong>English:</strong> C2 Proficiency (Cambridge)</li>
+      <li><strong>Hungarian:</strong> Native</li>
+      <li><strong>Romanian:</strong> Second language</li>
+    </ul>
+  </section>
 
 </body>
 </html>

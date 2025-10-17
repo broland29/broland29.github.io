@@ -1,51 +1,132 @@
 body {
-  font-family: Arial, sans-serif;
+  font-family: system-ui, sans-serif;
+  margin: 2rem auto;
+  max-width: 900px;
   line-height: 1.6;
-  background-color: #f4f4f4;
   color: #222;
-  padding: 2rem;
-  max-width: 800px;
-  margin: auto;
+  background: #fff;
+}
+
+/* Header layout */
+header {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+header img {
+  height: 250px;
+  border-radius: 10px;
 }
 
 h1, h2, h3 {
-  color: #111;
+  margin-bottom: 0.3em;
 }
 
-a {
-  color: #0077cc;
-  text-decoration: none;
-}
-
-a:hover {
-  text-decoration: underline;
-}
-
-button {
-  margin-top: 1.5rem;
-  padding: 0.5rem 1rem;
-  font-size: 1rem;
-  cursor: pointer;
-  background-color: #0077cc;
-  color: #fff;
+hr {
   border: none;
-  border-radius: 5px;
+  border-top: 1px solid #ccc;
+  margin: 1.5em 0;
+}
+
+/* Button styling */
+button {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  padding: 8px 16px;
+  border: none;
+  background: #0078d7;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+  z-index: 100;
 }
 
 button:hover {
-  background-color: #005fa3;
+  background: #005fa3;
 }
 
-#cv-container {
-  font-family: Arial, Helvetica, sans-serif;
-  line-height: 1.5;
+/* General content spacing */
+section {
+  margin-bottom: 1.5rem;
 }
 
+ul {
+  padding-left: 1.2rem;
+}
+
+/* Print layout */
 @media print {
-  body * {
-    visibility: hidden;   /* hide everything */
+  /* Hide UI elements */
+  button {
+    display: none;
   }
-  #cv-container, #cv-container * {
-    visibility: visible;  /* show only the CV */
+
+  /* Page setup */
+  @page {
+    size: A4;
+    margin: 0.7cm 1.1cm; /* slightly more breathing room */
+  }
+
+  body {
+    margin: 0;
+    max-width: 100%;
+    color: #000;
+    font-size: 13px;      /* was 11px — about 120% bigger */
+    line-height: 1.4;     /* more readable line height */
+  }
+
+  header img {
+    height: 160px;        /* was 140px — proportional increase */
+  }
+
+  h1 {
+    font-size: 24px;      /* was 20px */
+    margin-bottom: 0.1em;
+  }
+
+  h2 {
+    font-size: 16px;      /* was 14px */
+    margin-top: 0.9em;
+    margin-bottom: 0.3em;
+  }
+
+  h3 {
+    font-size: 13px;      /* was 12px */
+    margin-bottom: 0.1em;
+  }
+
+  p, li {
+    margin: 0.25em 0;
+  }
+
+  ul {
+    padding-left: 1.1rem;
+    margin-top: 0.2em;
+    margin-bottom: 0.6em;
+  }
+
+  hr {
+    border-top: 1px solid #999;
+    margin: 0.9em 0;
+  }
+
+  a {
+    color: black;
+    text-decoration: none;
+  }
+
+  /* Prevent awkward page breaks */
+  header, section, article {
+    page-break-inside: avoid;
+  }
+
+  /* Slightly reduce section spacing */
+  section {
+    margin-bottom: 0.9rem;
   }
 }
+
+
